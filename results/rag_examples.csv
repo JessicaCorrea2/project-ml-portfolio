@@ -1,0 +1,69 @@
+question,answer,sources,correct
+¿Qué es un RAG?,"question: ¿Qué es un RAG? context: ¿Cómo funciona RAG?
+ ¿Cómo funciona RAG?
+Recuperación: 
+La RAG comienza con una búsqueda de entrada. Podría ser la pregunta de un 
+usuario o cualquier fragmento de texto que requiera una respuesta detallada.
+Un modelo de recuperación toma información pertinente de las bases de 
+conocimiento, bases de datos o fuentes externas, o de varias fuentes a la vez. 
+El lugar donde busca el modelo depende de lo que pide la búsqueda de entrada. ¡Muchas Gracias!
+","Machine Learning avanzado_semana 6.pdf, página 13; Machine Learning avanzado_semana 6.pdf, página 10; Machine Learning avanzado_semana 6.pdf, página 26",Sí
+¿Qué beneficios tiene utilizar RAG?,"question: ¿Qué beneficios tiene utilizar RAG? context: ¿Cómo funciona RAG?
+ ¿Qué beneficios tiene utilizar RAGs?
+• La RAG es una opción más rentable ya que requiere menos cómputo y 
+almacenamiento, lo que significa que no es necesario tener tu propio LLM ni 
+gastar tiempo y dinero para ajustar tu modelo.
+• Una cosa es afirmar que es exacta y otra es demostrarlo. La RAG puede citar sus 
+fuentes externas y proporcionárselas al usuario para respaldar sus respuestas. 
+Si así lo desea, el usuario puede evaluar las fuentes para confirmar que la 
+respuesta que recibió es precisa. 
+• Los modelos de RAG son versátiles y se pueden aplicar a una amplia gama de 
+tareas de procesamiento del lenguaje natural, incluidos sistemas de diálogo, 
+generación de contenido y recuperación de información.
+• El sesgo puede ser un problema en cualquier AI creada por el hombre. Al confiar 
+en fuentes externas verificadas, la RAG puede ayudar a reducir el sesgo en sus 
+respuestas. ¿Cómo funciona RAG?
+Recuperación: 
+La RAG comienza con una búsqueda de entrada. Podría ser la pregunta de un 
+usuario o cualquier fragmento de texto que requiera una respuesta detallada.
+Un modelo de recuperación toma información pertinente de las bases de 
+conocimiento, bases de datos o fuentes externas, o de varias fuentes a la vez. 
+El lugar donde busca el modelo depende de lo que pide la búsqueda de entrada.","Machine Learning avanzado_semana 6.pdf, página 13; Machine Learning avanzado_semana 6.pdf, página 15; Machine Learning avanzado_semana 6.pdf, página 10",Sí
+¿Qué es LangChain?,"question: ¿Qué es LangChain? context: ¿Cómo funciona RAG?
+ ¡Muchas Gracias!
+ ¡Muchas Gracias!
+","Machine Learning avanzado_semana 6.pdf, página 13; Machine Learning avanzado_semana 7.pdf, página 26; Machine Learning avanzado_semana 6.pdf, página 26",Sí
+¿Qué es un autoencoder?,"question: ¿Qué es un autoencoder? context: ¿Qué es un autocodificador?
+Un autocodificador (autoencoder) es un tipo de arquitectura de red neuronal diseñada 
+para comprimir (codificar) de manera eficiente los datos de entrada a sus características 
+esenciales y luego reconstruir (decodificar) la entrada original de esta representación 
+comprimida.
+ Variational Autoencoders (VAEs)
+Surgen con el objetivo de no solo reconstruir 
+datos como un autoencoder clásico, sino 
+también aprender una distribución probabilística 
+en el espacio latente que nos permita generar 
+nuevos datos.
+Los autocodificadores variacionales (VAE) son 
+modelos generativos que se utilizan en 
+aprendizaje automático  (ML) para generar 
+nuevos datos en forma de variaciones de los 
+datos de entrada con los que se entrenan. 
+Además, realizan tareas comunes a otros 
+autocodificadores, como la eliminación de ruido. ¿Qué es un autocodificador?
+La mayoría de los tipos de autoencoders se utilizan 
+para tareas de inteligencia artificial relacionadas 
+con la extracción de características, como 
+compresión de datos, eliminación de ruido de 
+imágenes, detección de anomalías y 
+reconocimiento facial. 
+Ciertos tipos de autocodificadores, como los 
+autocodificadores variacionales (VAE) y los 
+autocodificadores adversariales (AAE), adaptan la 
+arquitectura del autocodificador para su uso en 
+tareas generativas, como la generación de 
+imágenes o de datos de series temporales.","Machine Learning avanzado_semana 7.pdf, página 2; Machine Learning avanzado_semana 7.pdf, página 4; Machine Learning avanzado_semana 7.pdf, página 3",Sí
+¿Qué son las GANs?,"question: ¿Qué son las GANs? context: ¿Cómo funciona RAG?
+ ¡Muchas Gracias!
+ ¡Muchas Gracias!
+","Machine Learning avanzado_semana 6.pdf, página 13; Machine Learning avanzado_semana 7.pdf, página 26; Machine Learning avanzado_semana 6.pdf, página 26",Sí

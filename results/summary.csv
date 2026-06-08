@@ -1,0 +1,6 @@
+model_name,task,dataset,accuracy,f1_score,final_loss,epochs,params,training_time_seconds,notes
+CNN_Fashion_MNIST,Clasificación de imágenes,Fashion-MNIST,0.8949,0.8954,0.2895,5,225034.0,303.95,"CNN con dos bloques convolucionales, max pooling, capa densa y dropout."
+DCGAN_Fashion_MNIST,Generación de imágenes,Fashion-MNIST,,,0.9978,5,2543809.0,78.31,"DCGAN con generador convolucional transpuesto y discriminador CNN. Loss final G=0.9978, D=1.1451."
+RAG_FAISS_QA,Preguntas y respuestas sobre documentos,PDFs del curso,,,,0,,3.65,"RAG con embeddings MiniLM, FAISS y modelo QA. Preguntas evaluadas: 5."
+LSTM_IMDB,Clasificación de sentimiento,IMDB,0.8245,0.8242,0.5632,2,714369.0,235.56,LSTM bidireccional para clasificación binaria de sentimiento en texto secuencial.
+Transformer_DistilBERT_IMDB,Clasificación de sentimiento,IMDB reducido,0.83,0.829,0.4041,2,66955010.0,21.96,Fine-tuning de DistilBERT para clasificación binaria de sentimiento en IMDB reducido.
